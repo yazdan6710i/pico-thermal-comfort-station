@@ -1,0 +1,22 @@
+# MicroPython libraries for Raspberry Pi Pico Thermal Comfort Station
+
+# Note: These libraries need to be uploaded to your Raspberry Pi Pico
+# They are not installable via pip as this is a MicroPython project
+
+# Required MicroPython libraries:
+# - ssd1306.py    : OLED display driver (download manually)
+# - dht.py        : DHT sensor library (built into MicroPython)
+# - machine       : Hardware control (built into MicroPython)
+# - utime         : Time functions (built into MicroPython)
+
+# Download ssd1306.py from:
+# https://github.com/micropython/micropython-lib/blob/master/micropython/drivers/display/ssd1306/ssd1306.py
+
+# Installation instructions:
+# 1. Install MicroPython firmware on Raspberry Pi Pico
+# 2. Upload ssd1306.py to the Pico
+# 3. Upload main.py to the Pico
+# 4. Connect hardware according to README.md
+# 5. Run the program
+
+# Hardware requirements are listed in README.md
